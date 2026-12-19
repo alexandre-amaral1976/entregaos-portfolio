@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./logo-horizontal-escuro.png">
+    <source media="(prefers-color-scheme: light)" srcset="./logo-horizontal-claro.png">
+    <img alt="EntregaOS" src="./logo-horizontal-claro.png" width="420">
+  </picture>
+</p>
 # EntregaOS — Sistema de Gestão de Entregas
 
 ## Portfólio profissional | Alexandre Amaral
