@@ -5,6 +5,7 @@
     <img alt="EntregaOS" src="./logo-horizontal-claro.png" width="420">
   </picture>
 </p>
+
 # EntregaOS — Sistema de Gestão de Entregas
 
 ## Portfólio profissional | Alexandre Amaral
