@@ -203,6 +203,7 @@ A validação em dispositivos móveis reais e ambientes comerciais deverá consi
 | CT-041 | Consultar dados de outro estabelecimento | Impedir acesso indevido |
 | CT-042 | Enviar informações inconsistentes | Preservar integridade |
 | CT-043 | Consultar registros de auditoria autorizados | Apresentar informações permitidas |
+| CT-044 | Consultar entregas atribuídas ao entregador autenticado | Exibir somente entregas autorizadas |
 
 Os casos apresentados constituem um catálogo demonstrativo de testes planejados.
 
@@ -428,7 +429,7 @@ Severidade e prioridade devem ser avaliadas separadamente, considerando impacto 
 
 Os identificadores CT desta matriz correspondem ao catálogo deste documento.
 
-Os casos de teste referenciados de forma preliminar no documento de requisitos deverão ser reconciliados com este catálogo em uma revisão consolidada.
+A matriz de requisitos utiliza os identificadores deste catálogo, incluindo CT-044, acrescentado como cenário proposto.
 
 ## 18. Estratégia de regressão
 
@@ -538,6 +539,11 @@ A apresentação dos cenários neste documento não implica sua execução ou ap
 - Homologação funcional.
 - Indicadores de qualidade.
 - Aplicação de inteligência artificial à qualidade de software.
+
+## Limite de validação entre instalações
+
+A restrição RN-ENTREGADOR-002 é uma regra de negócio do produto. Em instalações locais independentes, a verificação está limitada aos dados disponíveis na instalação. A garantia global entre instalações exige coordenação compartilhada, ainda não validada; não se afirma bloqueio global no MVP local.
+Os testes CT-009 e CT-010 devem distinguir o contexto local de um futuro cenário integrado entre instalações.
 
 ---
 

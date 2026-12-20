@@ -260,15 +260,15 @@ Funcionalidade: Confirmação de recebimento
 
 | Necessidade de negócio | Requisito | História | Caso de teste proposto |
 |---|---|---|---|
-| Centralizar entregas | RF-012 | HU-001 | CT-001 |
-| Organizar atividades do entregador | RF-017 | HU-002 | CT-002 |
-| Apoiar planejamento de rotas | RF-020 | HU-003 | CT-003 |
-| Tratar indisponibilidade de localização | RF-022 | HU-003 | CT-004 |
-| Preservar autonomia do entregador | RF-025 | HU-003 | CT-005 |
-| Acompanhar operações | RF-026 | HU-004 | CT-006 |
-| Confirmar recebimento | RF-031 | HU-005 | CT-007 |
-| Registrar confirmação alternativa | RF-032 | HU-005 | CT-008 |
-| Disponibilizar acompanhamento ao recebedor | RF-030 | HU-006 | CT-009 |
+| Centralizar entregas | RF-012 | HU-001 | CT-001 e CT-002 |
+| Organizar atividades do entregador | RF-017 | HU-002 | CT-044 |
+| Apoiar planejamento de rotas | RF-020 | HU-003 | CT-019 |
+| Tratar indisponibilidade de localização | RF-022 | HU-003 | CT-020 |
+| Preservar autonomia do entregador | RF-025 | HU-003 | CT-024 |
+| Acompanhar operações | RF-026 | HU-004 | CT-033 e CT-035 |
+| Confirmar recebimento | RF-031 | HU-005 | CT-026 e CT-027 |
+| Registrar confirmação alternativa | RF-032 | HU-005 | CT-029 e CT-030 |
+| Disponibilizar acompanhamento ao recebedor | RF-030 | HU-006 | CT-037 e CT-038 |
 
 ## 9. Priorização dos requisitos
 

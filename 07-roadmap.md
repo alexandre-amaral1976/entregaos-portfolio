@@ -15,7 +15,8 @@ O roadmap considera a entrega incremental de valor, a viabilidade técnica, as n
 | Projeto | EntregaOS |
 | Responsável | Alexandre Amaral |
 | Natureza | Projeto independente |
-| Início | 1 de dezembro de 2026 |
+| Início efetivo | 29/11/2026 |
+| Início do desenvolvimento | 01/12/2026 |
 | Segmento | Gestão operacional de entregas |
 | Estratégia | Desenvolvimento incremental |
 | Entrega inicial | MVP |

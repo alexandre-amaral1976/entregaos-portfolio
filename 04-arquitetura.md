@@ -453,6 +453,10 @@ A execução local dos componentes não representa homologação automática de 
 - Alinhamento entre negócio e tecnologia.
 - Planejamento de evolução de produtos.
 
+## Limite de validação entre instalações
+
+A restrição RN-ENTREGADOR-002 é uma regra de negócio do produto. Em instalações locais independentes, a verificação está limitada aos dados disponíveis na instalação. A garantia global entre instalações exige coordenação compartilhada, ainda não validada; não se afirma bloqueio global no MVP local.
+
 ---
 
 **Autor:** Alexandre Amaral

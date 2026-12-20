@@ -10,7 +10,8 @@
 | Segmento | Gestão operacional de entregas |
 | Natureza | Projeto independente |
 | Responsável | Alexandre Amaral |
-| Início | Dezembro de 2026 |
+| Início efetivo | 29/11/2026 |
+| Início do desenvolvimento | 01/12/2026 |
 | Estágio | Desenvolvimento e validação do MVP |
 
 ## 2. Contexto de negócio

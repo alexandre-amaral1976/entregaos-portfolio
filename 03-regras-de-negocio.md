@@ -273,6 +273,10 @@ A especificação de uma regra não implica automaticamente sua implementação 
 - Controle de mudanças.
 - Alinhamento entre negócio, desenvolvimento e qualidade.
 
+## Limite de validação entre instalações
+
+A restrição RN-ENTREGADOR-002 é uma regra de negócio do produto. Em instalações locais independentes, a verificação está limitada aos dados disponíveis na instalação. A garantia global entre instalações exige coordenação compartilhada, ainda não validada; não se afirma bloqueio global no MVP local.
+
 ---
 
 **Autor:** Alexandre Amaral

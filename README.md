@@ -68,6 +68,7 @@ O escopo do MVP contempla:
 | Leaflet | Visualização de mapas |
 | OSRM | Planejamento de rotas |
 | Nominatim | Geocodificação |
+| Capacitor | Integração móvel em desenvolvimento e validação |
 | PWA | Estratégia de acesso multiplataforma |
 | Git | Controle de versionamento |
 | Linux / WSL | Ambiente de desenvolvimento |
@@ -101,7 +102,9 @@ As decisões de negócio, validações funcionais e direcionamentos do produto s
 
 ## 8. Situação do projeto
 
-- Início: dezembro de 2026.
+- Ideia original: anterior a novembro de 2026, sem data específica.
+- Início efetivo: 29/11/2026.
+- Início oficial do desenvolvimento: 01/12/2026.
 - Natureza: projeto independente.
 - Estágio: desenvolvimento e validação do MVP.
 - Modelo inicial: instalação local por estabelecimento.
